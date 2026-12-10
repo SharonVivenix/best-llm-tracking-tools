@@ -252,6 +252,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related repositories
 
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
 - [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
 - [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): AI visibility toolkit: audit pages for AEO, count AI crawler hits and score brand mentions in ChatGPT answers.
 - [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): Best AEO tracking tools compared by where they measure, plus Python to find AI crawler and citation gaps in your access logs.
