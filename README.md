@@ -249,3 +249,11 @@ Plan facts come from vendor pages verified in August 2026, plus the cloro pricin
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
+- [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): AI visibility toolkit: audit pages for AEO, count AI crawler hits and score brand mentions in ChatGPT answers.
+- [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): Best AEO tracking tools compared by where they measure, plus Python to find AI crawler and citation gaps in your access logs.
+- [best-ai-search-engines](https://github.com/SharonVivenix/best-ai-search-engines): Best AI search engines and the best AI search visibility tool, routed by job with a Python tool picker and comparison table.
+- [best-ai-search-monitoring-tools-for-chatgpt](https://github.com/SharonVivenix/best-ai-search-monitoring-tools-for-chatgpt): Best AI search monitoring tools for ChatGPT compared by collection method and data access, plus a Node script that parses answer rank.
