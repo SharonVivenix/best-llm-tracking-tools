@@ -258,3 +258,4 @@ MIT. See [LICENSE](LICENSE).
 - [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): Best AEO tracking tools compared by where they measure, plus Python to find AI crawler and citation gaps in your access logs.
 - [best-ai-search-engines](https://github.com/SharonVivenix/best-ai-search-engines): Best AI search engines and the best AI search visibility tool, routed by job with a Python tool picker and comparison table.
 - [best-ai-search-monitoring-tools-for-chatgpt](https://github.com/SharonVivenix/best-ai-search-monitoring-tools-for-chatgpt): Best AI search monitoring tools for ChatGPT compared by collection method and data access, plus a Node script that parses answer rank.
+- [best-tools-for-tracking-llm-visibility](https://github.com/SharonVivenix/best-tools-for-tracking-llm-visibility): LLM visibility tools filtered by four questions with a shell script.
