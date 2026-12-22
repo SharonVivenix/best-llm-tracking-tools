@@ -5,7 +5,7 @@
   </a>
 </p>
 
-Every chart in an LLM visibility dashboard is an estimate built from a sample of answers, and most vendors never tell you how big that sample is. This repo compares the [best LLM tracking tools](https://aiclicks.io/blog/best-tools-for-tracking-llm-visibility) on the numbers that decide whether their charts mean anything: how answers are collected, how many answers the entry plan buys, what one thousand answers cost, and how wide the error bar is on a single prompt. Then it gives you the code to check those numbers against your own data.
+Every chart in an LLM visibility dashboard is an estimate built from a sample of answers, and most vendors never tell you how big that sample is. This repo compares the [best LLM tracking tools](https://aiclicks.io/) on the numbers that decide whether their charts mean anything: how answers are collected, how many answers the entry plan buys, what one thousand answers cost, and how wide the error bar is on a single prompt. Then it gives you the code to check those numbers against your own data.
 
 A prompt that a tracker runs once a day on one engine collects 30 answers a month. At a true visibility of 30%, the 95% interval on that prompt runs from about 17 to 48 percent. A tool that refreshes weekly collects 4 answers, and the interval stretches from 5 to 70 percent. When a dashboard shows a prompt moving from 25% to 40% in a week, that is usually sampling noise. The math is short, so it ships here as a dependency free Python package.
 
