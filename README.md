@@ -252,6 +252,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related repositories
 
+- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): Best generative optimization tools as a YAML dataset with a Python CLI that picks a plan by rung, budget and engine count.
 - [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
 - [best-peec-ai-alternatives](https://github.com/SharonVivenix/best-peec-ai-alternatives): Best Peec AI alternatives as data, plus a Python solver for the cheapest plan that covers the AI engines you need.
 - [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): AI visibility toolkit: audit pages for AEO, count AI crawler hits and score brand mentions in ChatGPT answers.
