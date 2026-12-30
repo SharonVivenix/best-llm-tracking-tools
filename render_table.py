@@ -51,11 +51,17 @@ def answers_per_month(t: dict) -> int | None:
 
 def cost_per_1k(t: dict) -> float | None:
     n = answers_per_month(t)
-    return t["price"] / n * 1000 if n else None
+    return t["price"] / n * 1000 if n and t["price"] is not None else None
 
 
 def money(cur: str, v: float) -> str:
     return f"{cur}{v:,.2f}".replace(".00", "")
+
+
+def price_cell(t: dict) -> str:
+    if t["price"] is None:
+        return f"Not published, {t['billing']}"
+    return f"{money(t['currency'], t['price'])}/mo, {t['billing']}"
 
 
 def noise_cell(t: dict) -> str:
@@ -98,7 +104,7 @@ def cost(tools: list[dict]) -> str:
     rows = []
     for t in tools:
         n, c = answers_per_month(t), cost_per_1k(t)
-        rows.append([t["name"], t["entry_plan"], f"{money(t['currency'], t['price'])}/mo, {t['billing']}",
+        rows.append([t["name"], t["entry_plan"], price_cell(t),
                      f"{n:,}" if n else "n/a", basis_cell(t),
                      money(t["currency"], c) if c else "n/a", t["trial"]])
     return _table(header, rows)
@@ -123,7 +129,7 @@ def main(argv: list[str] | None = None) -> int:
     tools = load()
 
     if a.answers is not None:
-        fit = [t for t in tools if (answers_per_month(t) or 0) >= a.answers]
+        fit = [t for t in tools if (answers_per_month(t) or 0) >= a.answers and cost_per_1k(t) is not None]
         for t in sorted(fit, key=cost_per_1k):
             print(f"{t['name']:<32} {answers_per_month(t):>7,} answers  "
                   f"{money(t['currency'], cost_per_1k(t))} per 1,000")

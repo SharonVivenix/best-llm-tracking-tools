@@ -67,15 +67,15 @@ The **One prompt, one engine, one month** column is computed by [render_table.py
 | Tool | What you get | Engines at entry | Collection | Refresh | One prompt, one engine, one month | API and export | Output |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [AIclicks](https://aiclicks.io) | Dashboard plus execution agents | 3 of 10, you pick | Not published | Daily | ±16 pts (n=30) | Private API on Business, MCP server | Execution, publishing and outreach |
-| [Qwairy](https://www.qwairy.co) | Dashboard | 10, no add ons | Mixed, labelled per engine | Not stated | n/a | REST API on Growth, €199 | Briefs |
-| [Scrunch AI](https://scrunch.com) | Dashboard plus CDN layer | 4 (ChatGPT, Perplexity, AI Overviews, Copilot) | Not published | Not stated | n/a | Data API on Enterprise only | Reports, page audits |
+| [Qwairy](https://www.qwairy.co) | Dashboard | 10, no add ons | Mixed, labelled per engine | Daily | ±16 pts (n=30) | REST API on Growth, €199 | Briefs |
+| [Scrunch AI](https://scrunch.com) | Dashboard plus CDN layer | 8, Claude is an Enterprise add on | Not published | Daily | ±16 pts (n=30) | Data API on Enterprise only | Reports, page audits |
 | [Allmond](https://allmond.app) | Dashboard | 4 (ChatGPT, Claude, Gemini, Perplexity) | Live ChatGPT interface | Weekly | ±21 pts (n=16) | Not stated | Client reports, no login needed |
-| [Rank Prompt](https://rankprompt.com) | Dashboard plus content | 6, all on paid plans | Not published | Weekly | ±33 pts (n=4) | Not stated | Content and outreach, shared credit pool |
-| [Profound](https://www.tryprofound.com) | Dashboard plus content agents | 1 (ChatGPT only) | Not published | Daily | ±16 pts (n=30) | No exports on Starter | Content agents, crawler analytics |
+| [Rank Prompt](https://rankprompt.com) | Dashboard plus content | 9, all on every plan | Not published | Weekly | ±33 pts (n=4) | REST API and MCP server | Content and outreach, shared credit pool |
+| [Profound](https://www.tryprofound.com) | Dashboard plus content agents | Up to 11 | Not published | Daily | ±16 pts (n=30) | Set in the contract | Content agents, crawler analytics |
 | [Semrush AI Visibility Toolkit](https://www.semrush.com/kb/1493-ai-visibility-toolkit) | SEO suite module | 4, extra domains and seats $99 each | Not published | Daily | ±16 pts (n=30) | Not stated | Reports, AI search site audit |
-| [SE Ranking](https://seranking.com) | SEO suite module | 4 (AI Overviews, AI Mode, ChatGPT, Perplexity) | Not published | Weekly | ±33 pts (n=4) | Not stated | Reports inside the SEO suite |
+| [SE Ranking](https://seranking.com) | SEO suite module | 5, part of the Core plan | Not published | Daily | ±16 pts (n=30) | Not stated | Reports inside the SEO suite |
 | [Peec AI](https://peec.ai) | Dashboard | 3, extra models from $35 each | Live assistant interfaces | Daily | ±16 pts (n=30) | API on Enterprise, MCP server | Reports |
-| [cloro](https://cloro.dev) | Raw answer API, no dashboard | 9 surfaces, no Claude | Engine surfaces, parsed to JSON | On demand | n/a | The product is the API, Python and JS, MCP server | Raw JSON with sources and fan out queries |
+| [cloro](https://cloro.com) | Raw answer API, no dashboard | 9 surfaces, no Claude | Engine surfaces, parsed to JSON | On demand | n/a | The product is the API, Python and JS, MCP server | Raw JSON with sources and fan out queries |
 <!-- TABLE:END -->
 
 ## What one thousand answers cost
@@ -86,18 +86,18 @@ Pricing pages count in prompts, credits, scans or responses. This table converts
 | Tool | Entry plan | Price | Answers per month | How it was derived | Cost per 1,000 answers | Trial |
 | --- | --- | --- | --- | --- | --- | --- |
 | AIclicks | Starter | $59/mo, monthly | 2,700 | 30 prompts x 3 engines x 30 runs | $21.85 | 3 days |
-| Qwairy | Starter | €79/mo, monthly | n/a | 1,300 credits, unit not convertible | n/a | Free plan, 120 credits |
-| Scrunch AI | Starter | $300/mo, monthly, $250 billed yearly | n/a | unit not convertible | n/a | 7 days, no card |
-| Allmond | Starter | $29/mo, monthly | 240 | vendor cap | $120.83 | 7 days |
-| Rank Prompt | Starter | $49/mo, monthly | n/a | 150 credits, unit not convertible | n/a | 7 days, 50 credits, card required |
-| Profound | Starter | $99/mo, billed yearly | 1,500 | vendor cap | $66 | None on Starter |
+| Qwairy | Starter | €79/mo, monthly | n/a | 2,500 credits, unit not convertible | n/a | Free plan, 120 credits |
+| Scrunch AI | Core | $250/mo, monthly | 15,000 | vendor cap | $16.67 | 7 days |
+| Allmond | Starter | $29/mo, monthly | 240 | vendor cap | $120.83 | 14 days, no card |
+| Rank Prompt | Starter | $49/mo, monthly | n/a | 150 credits, unit not convertible | n/a | 7 days, plus a free plan |
+| Profound | Enterprise | Not published, custom contract | n/a | unit not convertible | n/a | Demo only |
 | Semrush AI Visibility Toolkit | Standalone toolkit | $99/mo, billed yearly, per domain | 3,000 | 25 prompts x 4 engines x 30 runs | $33 | None |
-| SE Ranking | Entry suite plan | $129/mo, monthly | n/a | unit not convertible | n/a | 14 days |
+| SE Ranking | Core | $129/mo, monthly | 3,750 | 25 prompts x 5 engines x 30 runs | $34.40 | 14 days |
 | Peec AI | Starter | $95/mo, monthly | 4,500 | 50 prompts x 3 engines x 30 runs | $21.11 | 7 days |
 | cloro | Hobby | $100/mo, monthly | 50,000 | 250,000 credits / 5 per answer | $2 | Free plan, 500 credits a month |
 <!-- COST:END -->
 
-Two notes on the derivation. AIclicks publishes a cap of 4,650 responses a month on Starter, which is above what 30 prompts on 3 engines use in a month, so the table prices the usage figure, not the cap. The cloro figure assumes 5 credits per answer, its published async rate for ChatGPT with web search, Copilot and AI Overviews. Perplexity, Gemini and AI Mode cost 4, so the real number lands a little lower.
+Two notes on the derivation. AIclicks publishes 2,790 responses a month on Starter, which is 30 prompts on 3 engines over a 31 day month, while the table uses 30 days for every tool. The cloro figure assumes 5 credits per answer, its published async rate for ChatGPT with web search, Copilot and AI Overviews. Perplexity, Gemini and AI Mode cost 4, so the real number lands a little lower.
 
 Filter by the volume you need:
 
@@ -108,9 +108,11 @@ python render_table.py --answers 2500
 
 ```
 cloro                             50,000 answers  $2 per 1,000
+Scrunch AI                        15,000 answers  $16.67 per 1,000
 Peec AI                            4,500 answers  $21.11 per 1,000
 AIclicks                           2,700 answers  $21.85 per 1,000
 Semrush AI Visibility Toolkit      3,000 answers  $33 per 1,000
+SE Ranking                         3,750 answers  $34.40 per 1,000
 ```
 
 Cost per answer is only half the comparison. cloro is ten times cheaper per answer because it hands you raw JSON and stops there, so the dashboard, the scoring and the follow up work become your job.
@@ -178,11 +180,11 @@ Tracks up to ten engines (ChatGPT, Perplexity, Gemini, Claude, Copilot, AI Overv
 
 ### 2. Qwairy
 
-Ten surfaces on the €79 Starter with no per engine add ons, and the most transparent collection labelling of the group. Billing is in credits (1,300 on Starter), and the public pages do not convert credits into answers, so the cost table cannot price it. The REST API starts on Growth at €199, crawler analytics on Business at €449.
+Ten surfaces on the €79 Starter with no per engine add ons, and the most transparent collection labelling of the group. Prompts are unlimited and billing is in credits (2,500 on Starter), and a credit pays for tracked answers as well as content work, so the cost table cannot price it. The REST API starts on Growth at €199, crawler analytics on Business at €449.
 
 ### 3. Scrunch AI
 
-Starter is $300 a month or $250 billed yearly, with 125 prompts, one country, and four engines (ChatGPT, Perplexity, AI Overviews, Copilot). Claude, Gemini, Meta AI, AI Mode and Grok require Enterprise, as do the Data API and SSO. The unusual part is the Agent Experience Platform, which runs at the CDN layer on Cloudflare, Akamai or Vercel and serves AI crawlers a structured version of your pages without code changes. That matters most for JavaScript heavy sites that crawlers parse badly.
+Core is $250 a month with 125 prompts, 15,000 AI responses and eight engines (ChatGPT, Perplexity, Gemini, AI Overviews, AI Mode, Bing AI Mode, Grok and Meta AI). Claude is an Enterprise add on, and the Data API and SSO sit on Enterprise too. The unusual part is the Agent Experience Platform, which runs at the CDN layer on Cloudflare, Akamai or Vercel and serves AI crawlers a structured version of your pages without code changes. That matters most for JavaScript heavy sites that crawlers parse badly.
 
 ### 4. Allmond
 
@@ -190,11 +192,11 @@ The cheapest entry at $29 for 240 scans. Scans the real ChatGPT interface, avera
 
 ### 5. Rank Prompt
 
-Six engines on every paid plan, ten brands on the $49 Starter, and up to 1,000 brands on Agency Plus at $299. Tracking and content generation draw from one credit pool of 150 on Starter, so every article you generate is tracking you did not run. Its FAQ points to weekly reports. The free robots.txt checker and prompt generator are worth a look even without a plan.
+Nine engines on every plan, one brand on the $49 Starter, and up to 500 brands on Agency Plus at $299. Tracking and content generation draw from one credit pool of 150 on Starter, so every article you generate is tracking you did not run. Its FAQ points to weekly reports. The free robots.txt checker and prompt generator are worth a look even without a plan.
 
 ### 6. Profound
 
-Starter is $99 billed yearly for ChatGPT only, 50 prompts, 1,500 responses and one seat, with no exports. Growth at $399 yearly adds Perplexity and AI Overviews. The rest of its nine engines, and Prompt Volumes (its query demand dataset), are Enterprise. Agent Analytics, which logs AI crawler hits on unlimited domains, is included from Starter and is the most useful thing on the entry plan.
+The self serve Starter and Growth plans are retired, and what remains is a custom Enterprise contract sold through a demo, with up to 11 engines. With no public price or answer volume, the cost table leaves it blank. Prompt Volumes, its query demand dataset, and Agent Analytics, which logs AI crawler hits, are the reasons to take the call.
 
 ### 7. Semrush AI Visibility Toolkit
 
@@ -202,11 +204,11 @@ A $99 a month add on, one domain, one user, 25 prompts, daily tracking, four eng
 
 ### 8. SE Ranking
 
-AI Results Tracker covers AI Overviews, AI Mode, ChatGPT and Perplexity inside the regular SEO suite from $129. A separate SE Visible dashboard handles mentions, citations and sentiment and refreshes weekly. A check equals one prompt on one engine, and prompt limits are described inconsistently across its pages, so the cost table leaves it blank.
+The Core plan at $129 now includes AI visibility tracking for 25 prompts a day on five engines, inside the regular SEO suite. A separate SE Visible product handles larger prompt sets with daily tracking.
 
 ### 9. Peec AI
 
-Scrapes assistant web interfaces and reports visibility, average position, citation share and sentiment. Every self serve plan has three models, and extra models cost $35 to $165 each depending on tier, so price the add ons before comparing headline numbers. Unlimited seats, a native MCP server, and AI Shopping Analytics since June 2026. API and SSO are Enterprise.
+Scrapes assistant web interfaces and reports visibility, average position, citation share and sentiment. Every self serve plan has three models, and extra models cost $35 to $165 a month each depending on tier, so price the add ons before comparing headline numbers. Unlimited seats, a native MCP server, and AI Shopping Analytics since June 2026. API and SSO are Enterprise.
 
 ### 10. cloro
 
@@ -238,13 +240,13 @@ Partly. Qwairy has a free plan with 120 credits, and cloro gives 500 credits a m
 
 ### Which of the best LLM visibility tools is right for a small team?
 
-Count the answers each plan collects. Among plans with a convertible volume, Peec AI and AIclicks sit at about $21 to $22 per thousand answers on daily refresh, Semrush at $33 and Profound at $66. Weekly tools are cheaper at the door but cannot resolve single prompt changes.
+Count the answers each plan collects. Among plans with a convertible volume, Scrunch sits at about $17 per thousand answers if you use its full allowance, Peec AI and AIclicks at $21 to $22 on daily refresh, and Semrush and SE Ranking at $33 to $34. Weekly tools are cheaper at the door but cannot resolve single prompt changes.
 
 ## Contributing
 
 Fix a price or add a tool in [tools.yaml](tools.yaml), run `python render_table.py --write`, and open a pull request as described in [CONTRIBUTING.md](CONTRIBUTING.md). CI fails if the tables and the data disagree.
 
-Plan facts come from vendor pages verified in August 2026, plus the cloro pricing page checked on 29 October 2026. The sampling analysis, the cost per answer derivation, the code and the tool notes were written for this repo. Vendor review scores were left out on purpose. Prices change often, so confirm on each vendor's page before buying.
+Plan facts come from vendor pages rechecked on 30 December, heading into 2027. SE Ranking showed euros on that visit, so its dollar price is carried over. The sampling analysis, the cost per answer derivation, the code and the tool notes were written for this repo. Vendor review scores were left out on purpose. Prices change often, so confirm on each vendor's page before buying.
 
 ## License
 
